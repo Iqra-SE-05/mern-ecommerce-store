@@ -16,6 +16,9 @@ app.use("/api/auth", authRoutes);
 const orderRoutes = require("./routes/orderRoutes");
 app.use("/api/orders", orderRoutes);
 
+const messageRoutes = require("./routes/messageRoutes");
+app.use("/api/messages", messageRoutes);
+
 app.get("/", (req, res) => {
   res.send("E-commerce API is running...");
 });

@@ -86,9 +86,12 @@ function Navbar() {
 
           {userInfo ? (
             <>
-              <span className="hidden md:block text-sm font-medium text-gray-900">
-                Hi, {userInfo.name}
-              </span>
+              <Link
+  to="/account"
+  className="hidden md:block text-sm font-medium text-gray-900 hover:underline"
+>
+  Hi, {userInfo.name}
+</Link>
               <button
                 onClick={handleLogout}
                 className="text-sm font-semibold border-2 border-gray-900 text-gray-900 px-4 py-1 rounded-full hover:bg-gray-900 hover:text-white transition"

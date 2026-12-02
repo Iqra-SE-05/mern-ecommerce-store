@@ -16,6 +16,10 @@ import ProductCard from "./components/ProductCard";
 import { useCart } from "./context/CartContext";
 import { API_URL } from "./config";
 import Wishlist from "./pages/Wishlist";
+import Contact from "./pages/Contact";
+import Policy from "./pages/Policy";
+import Footer from "./components/Footer";
+import Account from "./pages/Account";
 
 function Home() {
   const [products, setProducts] = useState([]);
@@ -171,8 +175,10 @@ function Home() {
               />
             ))}
           </div>
-        )}
+                )}
       </div>
+
+      <Footer />
     </div>
   );
 }
@@ -185,8 +191,11 @@ function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/cart" element={<Cart />} />
       <Route path="/wishlist" element={<Wishlist />} />
+      <Route path="/contact" element={<Contact />} />
+      <Route path="/policy/:type" element={<Policy />} />
       <Route path="/checkout" element={<Checkout />} />
       <Route path="/orders" element={<Orders />} />
+      <Route path="/account" element={<Account />} />
       <Route path="/order-success" element={<OrderSuccess />} />
       <Route path="/admin" element={<AdminDashboard />} />
       <Route path="/admin/orders" element={<AdminOrders />} />
